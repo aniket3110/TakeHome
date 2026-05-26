@@ -1,0 +1,21 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+
+/tests/IngestionApi.IntegrationTests
+/.vs/TakeHome/CopilotIndices/17.14.1679.25730
+/.vs/TakeHome/FileContentIndex
+/.vs/TakeHome/v17
+/src/DesktopApp/bin/Debug/net8.0-windows
+/src/DesktopApp/obj/Debug/net8.0-windows/ref
+/src/DesktopApp/obj/Debug/net8.0-windows/refint
+/src/DeviceSimulator/bin/Debug/net8.0
+/src/DeviceSimulator/obj/Debug/net8.0/ref
+/src/DeviceSimulator/obj/Debug/net8.0/refint
+/src/IngestionApi/bin/Debug/net8.0
+/src/IngestionApi/obj/Debug/net8.0/refint
+/src/IngestionApi/obj/Debug/net8.0/ref
+/src/IngestionApi/obj/Debug/net8.0
+/src/DeviceSimulator/obj/Debug/net8.0
+/.vs/TakeHome/DesignTimeBuild
